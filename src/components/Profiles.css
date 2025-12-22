@@ -1,0 +1,57 @@
+/* Styles for the Profiles section */
+
+.profiles {
+    padding: 40px 30px;
+    background-color: #f7f8f8;
+}
+
+.profiles h2 {
+    text-align: center;
+    color: #3da5ff;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Search input styles */
+.search-container {
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+
+.search-input {
+    padding: 12px 20px;
+    font-size: 26px;
+    width: 100px;
+    max-width: 400px;
+    border: 2px solid #3da5ff;
+    border-radius: 25px;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #a11250;
+
+}
+
+.no-results {
+    text-align: center;
+    color: #a11250;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.loading {
+    text-align: center;
+    color: #3da5ff;
+    font-size: 20px;
+    padding: 50px;
+}

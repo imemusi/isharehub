@@ -1,0 +1,40 @@
+/* Footer.css */
+/* Styles for the Footer component */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1a1a1a;
+    padding: 30px;
+}
+
+.footer-about h4 {
+    color: #c9ed12;
+    margin-bottom: 10px;
+}
+
+.footer-about p {
+    color: white;
+    font-size: 14px;
+    max-width: 350px;
+    line-height: 1.5;
+}
+
+.footer-links {
+    text-align: right;
+}
+
+.footer-links p {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    display: block;
+    background-color: #c9ed12;
+    color: #a11250;
+    text-decoration: none;
+    padding: 5px 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}

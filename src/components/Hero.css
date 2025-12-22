@@ -1,0 +1,31 @@
+/* Hero.css*/
+/* Styles for the Hero component */
+
+.hero {
+    background-color: #f67202;
+    padding: 50px 30px;
+    text-align: center;
+
+}
+
+.hero h1 {
+    color: #a11250;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #a11250;
+    font-size: 16px;
+    max-width: 500px;
+    margin: 0 auto 25px auto;
+}
+
+.hero-button {
+    background-color: #f7f8f8;
+    color: #a11250;
+    border: none;
+    padding:  12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}

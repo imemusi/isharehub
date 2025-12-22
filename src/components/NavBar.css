@@ -1,0 +1,37 @@
+/* NavBar.css*/
+/* Styles for NavBar component*/
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3da5ff;
+    padding: 15px 30px;
+
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+    color: #a11250;
+}
+
+.nav-links {
+    display:flex;
+    list-style: none;
+    gap: 30px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #a11250;
+}
+
+.cta-button {
+    background-color: #f7f8f8;
+    color: #a11250;
+    border: 1px solid #a11250;
+    padding: 10px 20px;
+    cursor: pointer;
+}
